@@ -1,8 +1,13 @@
 # Homebrew tap for AI·mana
 
 ```sh
+brew tap p4ranoic0/tap
+brew trust --formula p4ranoic0/tap/usage-relay
 brew install p4ranoic0/tap/usage-relay
 ```
+
+Homebrew only loads formulae from third-party taps you have trusted. The middle line trusts just this
+formula; `brew trust --tap p4ranoic0/tap` would trust everything the tap adds later too.
 
 `usage-relay` publishes your Claude Code and Codex usage to a file that the
 [AI·mana](https://github.com/p4ranoic0/AI-mana) app reads on iPhone, iPad and Apple Watch.

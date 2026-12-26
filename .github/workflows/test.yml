@@ -28,7 +28,10 @@ jobs:
             echo /home/linuxbrew/.linuxbrew/bin >> "$GITHUB_PATH"
           fi
       - name: Tap this checkout
-        run: brew tap p4ranoic0/tap "$GITHUB_WORKSPACE"
+        run: |
+          brew tap p4ranoic0/tap "$GITHUB_WORKSPACE"
+          # Homebrew refuses formulae from taps nobody has trusted (Tap Trust).
+          brew trust --tap p4ranoic0/tap
       - name: Style and audit
         if: runner.os == 'macOS'
         run: |

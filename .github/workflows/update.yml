@@ -44,6 +44,7 @@ jobs:
         if: steps.update.outputs.version != ''
         run: |
           brew tap p4ranoic0/tap "$GITHUB_WORKSPACE"
+          brew trust --tap p4ranoic0/tap
           brew style p4ranoic0/tap
           brew audit --strict --online --tap p4ranoic0/tap
           brew install p4ranoic0/tap/usage-relay
