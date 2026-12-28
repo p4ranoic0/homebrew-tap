@@ -6,23 +6,23 @@ class UsageRelay < Formula
   # The macOS tarball is a universal binary (arm64 and x86_64).
   on_macos do
     on_arm do
-      url "https://github.com/p4ranoic0/AI-mana/releases/download/v1.3.0/usage-relay-1.3.0-macos-universal.tar.gz"
-      sha256 "9d1efa0f71085b99e79041e1527a9d9b2c5f2441ff8a77360521afb96fa3d645"
+      url "https://github.com/p4ranoic0/AI-mana/releases/download/v1.4.0/usage-relay-1.4.0-macos-universal.tar.gz"
+      sha256 "267df4ad8511b4a54f45cfa92de3f4fbabc4327b048d0b24ecb656da3d4f370a"
     end
     on_intel do
-      url "https://github.com/p4ranoic0/AI-mana/releases/download/v1.3.0/usage-relay-1.3.0-macos-universal.tar.gz"
-      sha256 "9d1efa0f71085b99e79041e1527a9d9b2c5f2441ff8a77360521afb96fa3d645"
+      url "https://github.com/p4ranoic0/AI-mana/releases/download/v1.4.0/usage-relay-1.4.0-macos-universal.tar.gz"
+      sha256 "267df4ad8511b4a54f45cfa92de3f4fbabc4327b048d0b24ecb656da3d4f370a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/p4ranoic0/AI-mana/releases/download/v1.3.0/usage-relay-1.3.0-linux-x86_64.tar.gz"
-      sha256 "8adde13c84d6f38173a2a76e657791daeabedb2742f107947d233e26c7fc67c2"
+      url "https://github.com/p4ranoic0/AI-mana/releases/download/v1.4.0/usage-relay-1.4.0-linux-x86_64.tar.gz"
+      sha256 "11ba31ffd60bb30f4276f3a46bda5f0b97fafe78a437ba6185f7d80354ad56bf"
     end
     on_arm do
-      url "https://github.com/p4ranoic0/AI-mana/releases/download/v1.3.0/usage-relay-1.3.0-linux-aarch64.tar.gz"
-      sha256 "0e67bff375aade5991c0f923bec318a5da28df7d226b76ab31bea4d763bc6e4f"
+      url "https://github.com/p4ranoic0/AI-mana/releases/download/v1.4.0/usage-relay-1.4.0-linux-aarch64.tar.gz"
+      sha256 "13d3b5dfbcbadfb1c81f46c4a46d7c96bd91a20ca16dd868fe1821b1239c90f8"
     end
   end
 
